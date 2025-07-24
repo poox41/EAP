@@ -1,0 +1,26 @@
+# Copyright (C) 2025 Intel Corporation
+# SPDX-License-Identifier: Apache-2.0
+
+services:
+  ekba-ui-mini:
+    build:
+      context: ../../src/ui/
+      dockerfile: docker/Dockerfile.mini
+    image: ${REGISTRY:-localhost:5000}/ekba/ui-mini:${TAG:-latest}
+
+  retriever-old:
+    build:
+      context: ../../src/
+      dockerfile: comps/retriever/Dockerfile
+    image: ${REGISTRY:-localhost:5000}/ekba/retriever:${TAG:-latest}
+
+  dataprep:
+    build:
+      context: ../../src/
+      dockerfile: comps/dataprep/Dockerfile
+    image: ${REGISTRY:-localhost:5000}/ekba/dataprep:${TAG:-latest}
+
+  webcrawler:
+    build:
+      context: ../../src/services/webcrawler/
+    image: ${REGISTRY:-localhost:5000}/ekba/webcrawler:${TAG:-latest}

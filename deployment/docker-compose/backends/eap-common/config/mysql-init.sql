@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS ekba_kb;
+USE ekba_kb;

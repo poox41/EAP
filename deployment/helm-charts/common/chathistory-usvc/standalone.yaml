@@ -1,0 +1,5 @@
+global:
+  REGISTRY: gar-registry.caas.intel.com/
+image:
+  tag: v2.0b
+MONGO_HOST: mongodb
